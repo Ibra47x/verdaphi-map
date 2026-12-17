@@ -1,0 +1,1 @@
+window.__vpv&&__vpv("T","# Rules for summarize\n\n## Instructions\nSay what the files hold in plain words. Name each place, date and thing exactly as the file does.\n\n## Lessons\n- Keep summaries to one sentence.\n\n<!-- version 2 -->\n");

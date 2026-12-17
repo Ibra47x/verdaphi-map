@@ -1,0 +1,1 @@
+window.__vpv&&__vpv("T","\"\"\"Make an invoice PDF from a CSV of days worked.\"\"\"\nimport csv, sys\nfrom reportlab.pdfgen import canvas\n\nDAY_RATE = 550\nOT = 1.5\n\ndef line_total(hours):\n    base = DAY_RATE\n    extra = max(0, hours - 10) * DAY_RATE / 10 * OT\n    return base + extra\n\ndef total(rows):\n    return sum(line_total(float(r[\"hours\"])) for r in rows)\n");

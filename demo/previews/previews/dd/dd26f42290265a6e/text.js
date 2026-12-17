@@ -1,0 +1,1 @@
+window.__vpv&&__vpv("T","body { margin: 0; background: #0f1d18; color: #eef4e6; font: 15px/1.5 system-ui, sans-serif; }\nheader { position: fixed; left: 24px; top: 18px; }\nh1 { font-weight: 300; letter-spacing: .04em; margin: 0; }\ncanvas { width: 100vw; height: 100vh; display: block; }\n");

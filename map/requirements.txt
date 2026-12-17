@@ -1,0 +1,13 @@
+# Open source libraries the File life map uses. install-backup.ps1 installs them one at a time
+# into _backup tool\map\venv only. If one can't install, the map uses the fallback it names.
+numpy
+scipy
+scikit-learn
+networkx
+leidenalg
+igraph
+gensim
+umap-learn
+# File previews (optional: without them the map still builds, with fewer previews)
+pillow
+pypdfium2

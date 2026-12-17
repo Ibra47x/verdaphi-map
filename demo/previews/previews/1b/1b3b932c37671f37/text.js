@@ -1,0 +1,1 @@
+window.__vpv&&__vpv("T","# Rules for extract\n\n## Instructions\nReport only what the files say. Copy every number exactly; never round or add one up.\n\n## Lessons\n- Hours come from the file row by row. A day the file gives as 9 hours stays 9.\n\n<!-- version 2 -->\n");

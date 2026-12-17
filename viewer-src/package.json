@@ -1,0 +1,15 @@
+{
+  "name": "verdaphi-viewer",
+  "private": true,
+  "version": "5.1.0",
+  "description": "Source of the Verdaphi map page",
+  "license": "MIT",
+  "dependencies": {
+    "3d-force-graph": "1.80.3",
+    "lottie-web": "5.13.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

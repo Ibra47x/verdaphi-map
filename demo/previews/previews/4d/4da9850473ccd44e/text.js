@@ -1,0 +1,1 @@
+window.__vpv&&__vpv("T","Invoice\r\nNo. 26-0101 \u00b7 Example Productions LLC (sample data)\r\nDay rate, 10 h 1 $550.00\r\nOvertime, 1.5x 3 $247.50\r\nLoad-out, after midnight 1 $82.50\r\nTotal $880.00");

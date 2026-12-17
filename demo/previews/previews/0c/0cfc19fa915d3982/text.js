@@ -1,0 +1,1 @@
+window.__vpv&&__vpv("T","<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Orbit<\/title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n<\/head>\n<body>\n  <header><h1>Orbit<\/h1><p>Drag to turn the model.<\/p><\/header>\n  <canvas id=\"view\"><\/canvas>\n  <script type=\"module\" src=\"main.js\"><\/script>\n<\/body>\n<\/html>\n");

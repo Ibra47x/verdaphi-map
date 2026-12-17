@@ -1,0 +1,6 @@
+node_modules/
+viewer-src/bundle.js
+__pycache__/
+*.pyc
+venv/
+*-s[0-9]*.png
